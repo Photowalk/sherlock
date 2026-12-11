@@ -1,9 +1,9 @@
 Airliners
 AniWorld
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -15,10 +15,11 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
