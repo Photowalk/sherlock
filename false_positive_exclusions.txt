@@ -1,29 +1,25 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -33,6 +29,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Substack
 Trakt
 TryHackMe
 Velomania
@@ -49,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
